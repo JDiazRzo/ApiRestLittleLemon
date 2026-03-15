@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <title>Little Lemon Restaurant</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav>
+        <h1> Little Lemon</h1>
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+    </nav>
+    <main>
+        <section class="hero">
+            <h2>Welcome to Little Lemon</h2>
+            <p>We are a family owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.</p>
+            <a href="/api/menu/" class="btn">View Menu</a>
+        </section>
+    </main>
+    <footer><p>&copy; 2024 Little Lemon Restaurant</p></footer>
+</body>
+</html>
